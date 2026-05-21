@@ -1,6 +1,9 @@
-# Personal Portfolio
+# Abuubkar Hussein Ali Portfolio
 
 This is a responsive personal portfolio website for the Web Technologies Lab 1 assignment.
+
+Student: Abuubkar Hussein Ali  
+Registration number: 24BIT024
 
 ## Features
 
@@ -23,4 +26,4 @@ This is a responsive personal portfolio website for the Web Technologies Lab 1 a
 
 GitHub Pages URL:
 
-`https://<your-username>.github.io/portfolio/`
+`https://abuubakarhussein8-ship-it.github.io/PORTFOLIO/`
